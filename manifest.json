@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "九大Moodle文字数カウンター",
+    "version": "1.0",
+    "description": "九大Moodleのテキストエディタに、文字数をカウントするカウンターを表示します。",
+    "content_scripts": [
+        {
+            "matches": ["https://moodle.s.kyushu-u.ac.jp/*"],
+            "js": ["content.js"]
+        }
+    ],
+    "icons": {
+        "48": "icon48.png"
+    }
+}
+
+
